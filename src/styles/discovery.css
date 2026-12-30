@@ -1,0 +1,335 @@
+/* Descoberta e edição seguem o mesmo contraste da capa inicial. */
+main:focus {
+  outline: none;
+}
+:where(.inside, .panel) a:not(.btn):hover,
+.subtle:hover,
+summary:hover {
+  color: var(--accent);
+}
+button:disabled {
+  opacity: 0.42;
+}
+.avatar img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.inside {
+  padding-top: clamp(24px, 3vw, 54px);
+}
+.inside > h1 {
+  margin: 6px 0 20px;
+}
+.manual,
+.tracker details,
+.info details {
+  border-top: 1px solid var(--line);
+  border-bottom: none;
+}
+.manual {
+  margin-bottom: 0;
+}
+.catalog {
+  margin: 0 0 34px;
+  border: 0;
+}
+.presets {
+  margin-bottom: 20px;
+  gap: 8px;
+}
+.presets button {
+  padding: 9px 16px;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.presets button:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.morefilters {
+  width: 100%;
+  border-top: 0;
+  margin: 0;
+  padding: 8px 0 16px;
+}
+.morefilters summary,
+.subtle {
+  font-size: 15px;
+  font-weight: 650;
+}
+.subtle {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  margin: 6px 0;
+}
+.posters {
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+}
+.posters .cover,
+.skeleton {
+  box-shadow: 0 5px 14px #21120b12;
+  border-radius: 8px;
+}
+.skeleton {
+  aspect-ratio: 2/3;
+  background: var(--line);
+}
+.posters button:hover b {
+  color: var(--accent);
+}
+.posters .cover img {
+  transition: transform 0.3s;
+}
+.posters button:hover img {
+  transform: scale(1.035);
+}
+.panel .detail > img,
+.workbanner {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.workbanner {
+  height: clamp(110px, 21vw, 300px);
+  margin-top: 24px;
+  border-radius: 10px;
+}
+.panel .detail .cover {
+  background: #22201e;
+}
+.panel .meta {
+  font-size: 15px;
+}
+.panel > p {
+  font-size: 16px;
+  line-height: 1.6;
+  max-height: 12em;
+  overflow: auto;
+}
+.info {
+  margin: 20px 0;
+  overflow-wrap: anywhere;
+}
+.specs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 18px;
+  padding: 18px 0;
+  border-block: 1px solid var(--line);
+}
+.specs dt {
+  font-size: 13px;
+  color: var(--muted);
+}
+.specs dd {
+  font-weight: 700;
+  margin: 3px 0 0;
+}
+.cast {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding: 4px 0 12px;
+}
+.cast div {
+  width: 88px;
+  font-size: 13px;
+  font-weight: 600;
+  flex: none;
+}
+.cast img {
+  border-radius: 5px;
+  width: 88px;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  object-position: top;
+  margin-bottom: 6px;
+}
+.week > span {
+  text-align: center;
+  color: var(--muted);
+}
+.week {
+  gap: 6px;
+}
+.week button {
+  padding: 12px 0;
+  min-height: 60px;
+  font-size: 11px;
+}
+.week .today {
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+.week button:not([aria-pressed='true']):hover {
+  background: var(--line);
+}
+.agenda {
+  max-width: 900px;
+}
+.agenda .row h2::first-letter,
+.agenda h3::first-letter {
+  text-transform: uppercase;
+}
+.agenda a:not(.event) {
+  text-decoration: underline;
+}
+.event {
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 18px 0;
+  line-height: 1.6;
+  font-size: 14px;
+}
+.event strong {
+  color: var(--accent);
+  font-size: 22px;
+  letter-spacing: -0.04em;
+}
+.event b {
+  font-size: 18px;
+}
+.event span {
+  margin-left: auto;
+}
+.tracker progress {
+  width: 100%;
+  height: 9px;
+  accent-color: var(--red);
+  margin-bottom: 19px;
+}
+.tracker .edit form {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.tracker .edit input {
+  margin: 5px 0 0;
+}
+.edit .wide {
+  grid-column: 1/-1;
+}
+.previewCover {
+  width: 96px;
+  border-radius: 6px;
+  margin-top: 8px;
+}
+.books.listLayout {
+  grid-template-columns: 1fr;
+  gap: 0;
+}
+.books.listLayout .card {
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+  gap: 16px;
+}
+.books.listLayout .frame {
+  width: 64px;
+}
+.books.listLayout .caption {
+  flex: 1;
+  width: auto;
+  overflow-wrap: anywhere;
+}
+.books.listLayout .progress {
+  max-width: 300px;
+}
+.books .caption .hint {
+  display: block;
+  margin: 5px 0;
+  font-size: 13px;
+}
+.books .caption .progress {
+  margin-top: 9px;
+}
+.toolbar {
+  padding: 16px 0;
+  border-block: 1px solid var(--line);
+}
+.toolbar input,
+.toolbar select,
+.toolbar button {
+  min-width: 0;
+}
+.toolbar .btn {
+  font-size: 15px;
+}
+.inside .row h2 {
+  min-width: 0;
+}
+@media (max-width: 700px) {
+  .posters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 14px;
+  }
+  .presets {
+    flex-wrap: nowrap;
+    overflow: auto;
+    scrollbar-width: none;
+  }
+  .presets button {
+    flex: none;
+  }
+  .catalog form > input,
+  .catalog form > .btn {
+    width: 100%;
+  }
+  .catalog form > select {
+    flex: 1 1 40%;
+    min-width: 0;
+  }
+  .week {
+    gap: 3px;
+  }
+  .week b {
+    font-size: 18px;
+  }
+  .week button {
+    min-height: 44px;
+    padding: 6px 0;
+  }
+  .event {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .event div {
+    flex: 1 1 65%;
+  }
+  .event span {
+    margin: 0;
+  }
+  .tracker .edit form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .agenda .actions {
+    gap: 6px;
+  }
+  .agenda .actions select {
+    min-width: 0;
+  }
+  .worktop details[open] {
+    margin: 12px 0;
+  }
+  .worktop details p {
+    overflow-wrap: anywhere;
+  }
+  .inside .tools {
+    flex: none;
+  }
+  .toolbar select {
+    flex: auto;
+    max-width: 100%;
+  }
+  .books .caption {
+    min-width: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .posters button:hover img {
+    transform: none;
+  }
+}

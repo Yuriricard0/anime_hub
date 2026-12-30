@@ -1,0 +1,35 @@
+{
+  "name": "anime-manga-hub",
+  "private": true,
+  "version": "0.6.0-dev",
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test:online": "node tests/online.mjs",
+    "test:ui": "node tests/preview.cjs && node tests/offline.cjs && node tests/navigation.cjs",
+    "dev:vite": "vite --configLoader native",
+    "build": "tsc --noEmit && vite build --configLoader native && node scripts/version-sw.mjs",
+    "preview": "vite preview --configLoader native",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "pdf-lib": "1.17.1",
+    "playwright": "1.62.1",
+    "prettier": "3.10.3",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}
